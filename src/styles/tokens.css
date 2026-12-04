@@ -1,0 +1,41 @@
+/* Design tokens. Values match the pitch video; change them there first. */
+:root {
+  --bg: #0A1428;        /* page background */
+  --panel: #101E3C;     /* cards, raised surfaces */
+  --panel-2: #16284D;   /* inset panels, chips at rest */
+  --app-bg: #0D1A35;    /* the app frame inside the page */
+  --side: #0A152C;      /* sidebar */
+  --line: #27407A;      /* borders, dividers, inactive outlines */
+  --white: #F4F7FB;     /* primary text */
+  --muted: #9FB2D4;     /* labels, secondary text */
+  --teal: #2DD4BF;      /* accent, confirmed state, active nav */
+  --teal-dk: #0F766E;   /* teal fills behind light text */
+  --amber: #FBBF24;     /* warnings, missing evidence, never-does rules */
+
+  --teal-tint: #2DD4BF22;
+  --amber-tint: #FBBF2418;
+
+  --radius: 14px;
+  --radius-card: 20px;
+  --radius-pill: 999px;
+
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-6: 24px;
+  --s-8: 32px;
+
+  --font-ui: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-bn: "Hind Siliguri", "Inter", system-ui, sans-serif;
+
+  --fs-body: 15px;
+  --fs-label: 13px;
+  --fs-heading: 20px;
+  --fs-title: 28px;
+
+  --sidebar-w: 240px;
+  --topbar-h: 64px;
+
+  --ease: 180ms ease-out;
+}
